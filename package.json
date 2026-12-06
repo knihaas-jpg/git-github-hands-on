@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "scripts": {
+    "benchmark:axe": "node benchmarks/run_axe_comparison.cjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.65.1"
+  }
+}

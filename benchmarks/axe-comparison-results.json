@@ -1,0 +1,526 @@
+{
+  "generated_at": "2026-11-24T10:20:39.096Z",
+  "axe_core_version": "4.14.1",
+  "fixture_count": 30,
+  "comparable_rules": [
+    {
+      "scanner_rule": "img-alt-missing",
+      "axe_rule": "image-alt",
+      "metrics": {
+        "true_positive": 5,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 25,
+        "precision": 1,
+        "recall": 1,
+        "agreement": 1
+      }
+    },
+    {
+      "scanner_rule": "link-empty",
+      "axe_rule": "link-name",
+      "metrics": {
+        "true_positive": 6,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 24,
+        "precision": 1,
+        "recall": 1,
+        "agreement": 1
+      }
+    }
+  ],
+  "scope": "Comparison is limited to missing image alt and unnamed-link checks. Review-only heuristic rules are not equivalent to axe-core violations.",
+  "limitations": [
+    "The fixtures are synthetic and do not represent the diversity of production websites.",
+    "axe-core and this scanner detect different rule scopes; metrics apply only to the explicitly mapped rules.",
+    "Axe results are an automated reference, not ground truth or WCAG certification."
+  ],
+  "pages": [
+    {
+      "id": "fixture-01",
+      "case": {
+        "image": "missing",
+        "link": "empty",
+        "heading": "skipped"
+      },
+      "scanner_findings": [
+        "img-alt-missing",
+        "heading-level-skipped",
+        "link-empty"
+      ],
+      "axe_violations": [
+        "image-alt",
+        "link-name"
+      ],
+      "axe_nodes_by_rule": {
+        "image-alt": 1,
+        "link-name": 1
+      }
+    },
+    {
+      "id": "fixture-02",
+      "case": {
+        "image": "empty",
+        "link": "empty",
+        "heading": "skipped"
+      },
+      "scanner_findings": [
+        "img-alt-empty",
+        "heading-level-skipped",
+        "link-empty"
+      ],
+      "axe_violations": [
+        "link-name"
+      ],
+      "axe_nodes_by_rule": {
+        "link-name": 1
+      }
+    },
+    {
+      "id": "fixture-03",
+      "case": {
+        "image": "generic",
+        "link": "generic",
+        "heading": "skipped"
+      },
+      "scanner_findings": [
+        "img-alt-generic",
+        "heading-level-skipped",
+        "link-generic"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-04",
+      "case": {
+        "image": "filename",
+        "link": "generic",
+        "heading": "empty"
+      },
+      "scanner_findings": [
+        "img-alt-suspicious",
+        "heading-empty",
+        "link-generic"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-05",
+      "case": {
+        "image": "descriptive",
+        "link": "raw-url",
+        "heading": "empty"
+      },
+      "scanner_findings": [
+        "heading-empty",
+        "link-raw-url"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-06",
+      "case": {
+        "image": "decorative",
+        "link": "raw-url",
+        "heading": "empty"
+      },
+      "scanner_findings": [
+        "heading-empty",
+        "link-raw-url"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-07",
+      "case": {
+        "image": "missing",
+        "link": "duplicate-label",
+        "heading": "ordered"
+      },
+      "scanner_findings": [
+        "img-alt-missing",
+        "link-generic",
+        "link-generic",
+        "link-duplicate-label",
+        "link-duplicate-label"
+      ],
+      "axe_violations": [
+        "image-alt"
+      ],
+      "axe_nodes_by_rule": {
+        "image-alt": 1
+      }
+    },
+    {
+      "id": "fixture-08",
+      "case": {
+        "image": "empty",
+        "link": "duplicate-label",
+        "heading": "ordered"
+      },
+      "scanner_findings": [
+        "img-alt-empty",
+        "link-generic",
+        "link-generic",
+        "link-duplicate-label",
+        "link-duplicate-label"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-09",
+      "case": {
+        "image": "generic",
+        "link": "descriptive",
+        "heading": "ordered"
+      },
+      "scanner_findings": [
+        "img-alt-generic"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-10",
+      "case": {
+        "image": "filename",
+        "link": "descriptive",
+        "heading": "skipped"
+      },
+      "scanner_findings": [
+        "img-alt-suspicious",
+        "heading-level-skipped"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-11",
+      "case": {
+        "image": "descriptive",
+        "link": "empty",
+        "heading": "skipped"
+      },
+      "scanner_findings": [
+        "heading-level-skipped",
+        "link-empty"
+      ],
+      "axe_violations": [
+        "link-name"
+      ],
+      "axe_nodes_by_rule": {
+        "link-name": 1
+      }
+    },
+    {
+      "id": "fixture-12",
+      "case": {
+        "image": "decorative",
+        "link": "empty",
+        "heading": "skipped"
+      },
+      "scanner_findings": [
+        "heading-level-skipped",
+        "link-empty"
+      ],
+      "axe_violations": [
+        "link-name"
+      ],
+      "axe_nodes_by_rule": {
+        "link-name": 1
+      }
+    },
+    {
+      "id": "fixture-13",
+      "case": {
+        "image": "missing",
+        "link": "generic",
+        "heading": "empty"
+      },
+      "scanner_findings": [
+        "img-alt-missing",
+        "heading-empty",
+        "link-generic"
+      ],
+      "axe_violations": [
+        "image-alt"
+      ],
+      "axe_nodes_by_rule": {
+        "image-alt": 1
+      }
+    },
+    {
+      "id": "fixture-14",
+      "case": {
+        "image": "empty",
+        "link": "generic",
+        "heading": "empty"
+      },
+      "scanner_findings": [
+        "img-alt-empty",
+        "heading-empty",
+        "link-generic"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-15",
+      "case": {
+        "image": "generic",
+        "link": "raw-url",
+        "heading": "empty"
+      },
+      "scanner_findings": [
+        "img-alt-generic",
+        "heading-empty",
+        "link-raw-url"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-16",
+      "case": {
+        "image": "filename",
+        "link": "raw-url",
+        "heading": "ordered"
+      },
+      "scanner_findings": [
+        "img-alt-suspicious",
+        "link-raw-url"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-17",
+      "case": {
+        "image": "descriptive",
+        "link": "duplicate-label",
+        "heading": "ordered"
+      },
+      "scanner_findings": [
+        "link-generic",
+        "link-generic",
+        "link-duplicate-label",
+        "link-duplicate-label"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-18",
+      "case": {
+        "image": "decorative",
+        "link": "duplicate-label",
+        "heading": "ordered"
+      },
+      "scanner_findings": [
+        "link-generic",
+        "link-generic",
+        "link-duplicate-label",
+        "link-duplicate-label"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-19",
+      "case": {
+        "image": "missing",
+        "link": "descriptive",
+        "heading": "skipped"
+      },
+      "scanner_findings": [
+        "img-alt-missing",
+        "heading-level-skipped"
+      ],
+      "axe_violations": [
+        "image-alt"
+      ],
+      "axe_nodes_by_rule": {
+        "image-alt": 1
+      }
+    },
+    {
+      "id": "fixture-20",
+      "case": {
+        "image": "empty",
+        "link": "descriptive",
+        "heading": "skipped"
+      },
+      "scanner_findings": [
+        "img-alt-empty",
+        "heading-level-skipped"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-21",
+      "case": {
+        "image": "generic",
+        "link": "empty",
+        "heading": "skipped"
+      },
+      "scanner_findings": [
+        "img-alt-generic",
+        "heading-level-skipped",
+        "link-empty"
+      ],
+      "axe_violations": [
+        "link-name"
+      ],
+      "axe_nodes_by_rule": {
+        "link-name": 1
+      }
+    },
+    {
+      "id": "fixture-22",
+      "case": {
+        "image": "filename",
+        "link": "empty",
+        "heading": "empty"
+      },
+      "scanner_findings": [
+        "img-alt-suspicious",
+        "heading-empty",
+        "link-empty"
+      ],
+      "axe_violations": [
+        "link-name"
+      ],
+      "axe_nodes_by_rule": {
+        "link-name": 1
+      }
+    },
+    {
+      "id": "fixture-23",
+      "case": {
+        "image": "descriptive",
+        "link": "generic",
+        "heading": "empty"
+      },
+      "scanner_findings": [
+        "heading-empty",
+        "link-generic"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-24",
+      "case": {
+        "image": "decorative",
+        "link": "generic",
+        "heading": "empty"
+      },
+      "scanner_findings": [
+        "heading-empty",
+        "link-generic"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-25",
+      "case": {
+        "image": "missing",
+        "link": "raw-url",
+        "heading": "ordered"
+      },
+      "scanner_findings": [
+        "img-alt-missing",
+        "link-raw-url"
+      ],
+      "axe_violations": [
+        "image-alt"
+      ],
+      "axe_nodes_by_rule": {
+        "image-alt": 1
+      }
+    },
+    {
+      "id": "fixture-26",
+      "case": {
+        "image": "empty",
+        "link": "raw-url",
+        "heading": "ordered"
+      },
+      "scanner_findings": [
+        "img-alt-empty",
+        "link-raw-url"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-27",
+      "case": {
+        "image": "generic",
+        "link": "duplicate-label",
+        "heading": "ordered"
+      },
+      "scanner_findings": [
+        "img-alt-generic",
+        "link-generic",
+        "link-generic",
+        "link-duplicate-label",
+        "link-duplicate-label"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-28",
+      "case": {
+        "image": "filename",
+        "link": "duplicate-label",
+        "heading": "skipped"
+      },
+      "scanner_findings": [
+        "img-alt-suspicious",
+        "heading-level-skipped",
+        "link-generic",
+        "link-generic",
+        "link-duplicate-label",
+        "link-duplicate-label"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-29",
+      "case": {
+        "image": "descriptive",
+        "link": "descriptive",
+        "heading": "skipped"
+      },
+      "scanner_findings": [
+        "heading-level-skipped"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    },
+    {
+      "id": "fixture-30",
+      "case": {
+        "image": "decorative",
+        "link": "descriptive",
+        "heading": "skipped"
+      },
+      "scanner_findings": [
+        "heading-level-skipped"
+      ],
+      "axe_violations": [],
+      "axe_nodes_by_rule": {}
+    }
+  ]
+}

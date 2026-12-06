@@ -1,0 +1,5 @@
+Django>=5.2,<6.0
+beautifulsoup4>=4.13,<5.0
+requests>=2.32,<3.0
+bleach>=6.2,<7.0
+gunicorn>=23.0,<24.0

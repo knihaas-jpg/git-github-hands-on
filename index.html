@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#15273d">
+  <title>AccessCMS</title>
+  <link rel="stylesheet" href="/api/assets/styles.css">
+  <script src="/api/assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="app-shell" id="app">
+    <aside class="sidebar" aria-label="Primary navigation">
+      <button class="brand" type="button" data-view="dashboard" aria-label="Go to dashboard">
+        <span class="brand-mark" aria-hidden="true">A</span>
+        <span>AccessCMS</span>
+      </button>
+
+      <nav class="nav-list">
+        <button class="nav-item active" type="button" data-view="dashboard">
+          <span aria-hidden="true">⌂</span><span>Dashboard</span>
+        </button>
+        <button class="nav-item" type="button" data-view="pages">
+          <span aria-hidden="true">▤</span><span>Pages</span>
+        </button>
+        <button class="nav-item" type="button" data-view="editor">
+          <span aria-hidden="true">✎</span><span>Page editor</span>
+        </button>
+        <button class="nav-item" type="button" data-view="history">
+          <span aria-hidden="true">↗</span><span>Audit history</span>
+        </button>
+        <button class="nav-item" type="button" data-view="guidelines">
+          <span aria-hidden="true">ⓘ</span><span>Guidelines</span>
+        </button>
+        <button class="nav-item" type="button" data-view="demo">
+          <span aria-hidden="true">◉</span><span>Demo</span>
+        </button>
+        <button class="nav-item" type="button" data-view="settings">
+          <span aria-hidden="true">⚙</span><span>Settings</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="avatar" aria-hidden="true">SN</div>
+        <div>
+          <strong>Sai Nihaas</strong>
+          <small>Editor</small>
+        </div>
+      </div>
+    </aside>
+
+    <div class="main-column">
+      <header class="topbar">
+        <button id="menuButton" class="icon-button mobile-menu" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+        <label class="search-box" for="globalSearch">
+          <span aria-hidden="true">⌕</span>
+          <input id="globalSearch" type="search" placeholder="Search pages...">
+        </label>
+        <button class="profile-button" type="button" data-action="logout" aria-label="Sign out">
+          <span class="avatar small" aria-hidden="true">SN</span>
+          <span>Sai Nihaas</span>
+          <span aria-hidden="true">⌄</span>
+        </button>
+      </header>
+
+      <main id="main-content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
