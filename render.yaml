@@ -2,6 +2,8 @@ services:
   - type: web
     name: accesscms
     runtime: python
+    plan: free
+    region: singapore
     buildCommand: pip install -r requirements.txt && python manage.py migrate
     startCommand: gunicorn config.wsgi:application --bind 0.0.0.0:$PORT
     envVars:
@@ -10,6 +12,6 @@ services:
       - key: DJANGO_DEBUG
         value: false
       - key: DJANGO_ALLOWED_HOSTS
-        sync: false
+        value: "*.onrender.com"
       - key: PYTHON_VERSION
         value: 3.13.0
