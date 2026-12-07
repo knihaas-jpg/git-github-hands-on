@@ -12,6 +12,6 @@ services:
       - key: DJANGO_DEBUG
         value: false
       - key: DJANGO_ALLOWED_HOSTS
-        value: "*.onrender.com"
+        value: accesscms-c0g3.onrender.com
       - key: PYTHON_VERSION
         value: 3.13.0
